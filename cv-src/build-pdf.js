@@ -22,10 +22,9 @@ a { color: inherit; text-decoration: none; }
 header { margin-bottom: 5.5mm; }
 .name { font-size: 25pt; font-weight: 500; letter-spacing: -0.035em; line-height: 1; margin: 0 0 2.4mm; }
 .role { font-size: 10.5pt; font-weight: 500; letter-spacing: -0.01em; margin: 0 0 2mm; }
-.role span { color: #6b6e72; font-weight: 400; }
-.contacts { font: 400 8.1pt/1.4 Geist, Arial, sans-serif; color: #3c3f43; display: flex; flex-wrap: wrap; gap: 0 4.2mm; margin: 0; padding: 0; list-style: none; }
+.role span { color: #6b6e72; font-weight: 400; margin-left: 2.8mm; }
+.contacts { font: 400 8.1pt/1.4 Geist, Arial, sans-serif; color: #3c3f43; display: flex; flex-wrap: wrap; gap: 0 6mm; margin: 0; padding: 0; list-style: none; }
 .contacts li { white-space: nowrap; }
-.contacts li::before { content: ""; display: inline-block; width: 1.3mm; height: 1.3mm; background: #c8401c; margin: 0 1.6mm 0.25mm 0; vertical-align: middle; }
 section { margin-top: 4.6mm; }
 h2, .row, .group { break-after: avoid; }
 li.b, .proj, .skills dd, .fig { break-inside: avoid; }
@@ -58,7 +57,7 @@ function head() {
   const contacts = C.person.contacts.map((c) => `<li><a href="${esc(c.href)}">${esc(c.text)}</a></li>`).join('');
   return `<header>
   <h1 class="name">${esc(C.person.name)}</h1>
-  <p class="role">${esc(C.person.headline)} <span>· ${esc(C.person.location)}</span></p>
+  <p class="role">${esc(C.person.headline)}<span>${esc(C.person.location)}</span></p>
   <ul class="contacts">${contacts}</ul>
 </header>`;
 }
@@ -70,7 +69,7 @@ function experience(kind) {
   if (kind === 'resume') body = bullets(C.resume.bullets);
   else body = C.cv.groups.map(([t, items]) => `<p class="group">${esc(t)}</p>${bullets(items)}`).join('');
   return `<section><h2>Experience</h2>
-  <div class="row"><div><span class="job">${esc(C.job.title)}</span> <span class="org">· ${esc(C.job.org)}, ${esc(C.job.place)}</span></div><div class="when">${esc(C.job.dates)}</div></div>
+  <div class="row"><div><span class="job">${esc(C.job.title)}</span><span class="org">, ${esc(C.job.org)}, ${esc(C.job.place)}</span></div><div class="when">${esc(C.job.dates)}</div></div>
   <p class="about">${esc(kind === 'resume' ? C.job.about : C.job.aboutLong)}</p>
   ${body}</section>`;
 }
@@ -87,7 +86,7 @@ function rest(kind) {
   const skills = (kind === 'resume' ? C.resume.skills : C.cv.skills)
     .map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join('');
   return `<section><h2>Education</h2>
-  <div class="row"><div><span class="job">${esc(C.education.degree)}</span> <span class="org">· ${esc(C.education.school)}</span></div><div class="when">${esc(C.education.dates)}</div></div></section>
+  <div class="row"><div><span class="job">${esc(C.education.degree)}</span><span class="org">, ${esc(C.education.school)}</span></div><div class="when">${esc(C.education.dates)}</div></div></section>
   <section><h2>Skills</h2><dl class="skills">${skills}</dl></section>
   <section><h2>Languages</h2><p>${esc(C.languages)}</p></section>`;
 }
@@ -101,7 +100,7 @@ function html(kind) {
     top = `<section><h2>Profile</h2><p class="lead">${esc(C.cv.profile)}</p>
       <div class="figs">${figs}</div><p class="note">${esc(C.cv.figuresNote)}</p></section>`;
   }
-  const title = `${C.person.name} — ${kind === 'resume' ? 'Resume' : 'CV'}`;
+  const title = `${C.person.name}, ${kind === 'resume' ? 'Resume' : 'CV'}`;
   return `<!doctype html><html lang="en"><head><meta charset="utf-8"><title>${esc(title)}</title>
 <meta name="author" content="${esc(C.person.name)}"><style>${css}</style></head>
 <body><div class="page">${head()}${top}${experience(kind)}${projects(kind === 'resume' ? C.resume.projects : C.cv.projects, kind === 'resume')}${rest(kind)}</div></body></html>`;

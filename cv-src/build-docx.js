@@ -25,7 +25,7 @@ function link(text, href, o = {}) {
 function contactLine() {
   const parts = [];
   C.person.contacts.forEach((c, i) => {
-    if (i) parts.push(run('   ·   ', { size: 19, color: SOFT }));
+    if (i) parts.push(run('   |   ', { size: 19, color: SOFT }));
     parts.push(link(c.text, c.href, { size: 19 }));
   });
   return new Paragraph({ children: parts, spacing: { after: 60 } });
@@ -40,7 +40,7 @@ function header() {
     new Paragraph({
       children: [
         run(C.person.headline, { size: 23, bold: true, color: INK }),
-        run('   ·   ' + C.person.location, { size: 23, color: SOFT }),
+        run('   |   ' + C.person.location, { size: 23, color: SOFT }),
       ],
       spacing: { after: 40 },
     }),
@@ -76,7 +76,7 @@ const twoEnds = (left, right, o = {}) => new Paragraph({
 function jobBlock(kind) {
   const out = [
     twoEnds(
-      [run(C.job.title, { size: 22, bold: true }), run('  ·  ' + C.job.org + ', ' + C.job.place, { size: 22 })],
+      [run(C.job.title, { size: 22, bold: true }), run(', ' + C.job.org + ', ' + C.job.place, { size: 22 })],
       C.job.dates,
       { spacing: { before: 60, after: 20 } },
     ),
@@ -106,7 +106,7 @@ function projectBlock(keys, short) {
     const text = short && p.short ? p.short : p.text;
     const name = p.href ? link(p.name, p.href, { size: 22, bold: true }) : run(p.name, { size: 22, bold: true });
     return new Paragraph({
-      children: [name, run('  ·  ' + p.tag + '.  ', { size: 22, color: SOFT }), run(text, { size: 22 })],
+      children: [name, run(', ' + p.tag + '. ', { size: 22, color: SOFT }), run(text, { size: 22 })],
       spacing: { after: 60 },
     });
   });
@@ -114,7 +114,7 @@ function projectBlock(keys, short) {
 
 function educationBlock() {
   return [twoEnds(
-    [run(C.education.degree, { size: 22, bold: true }), run('  ·  ' + C.education.school, { size: 22 })],
+    [run(C.education.degree, { size: 22, bold: true }), run(', ' + C.education.school, { size: 22 })],
     C.education.dates,
     { spacing: { after: 40 } },
   )];
@@ -136,7 +136,7 @@ function build(kind) {
     children.push(new Paragraph({
       children: [
         run(C.cv.figuresNote + ':  ', { size: 21, italics: true, color: SOFT }),
-        run(C.cv.figures.map(([n, l]) => n + ' ' + l).join('  ·  '), { size: 21, bold: true }),
+        run(C.cv.figures.map(([n, l]) => n + ' ' + l).join('; '), { size: 21, bold: true }),
       ],
       spacing: { after: 60 },
     }));
@@ -150,7 +150,7 @@ function build(kind) {
   const title = kind === 'resume' ? 'Resume' : 'CV';
   return new Document({
     creator: C.person.name,
-    title: `${C.person.name} — ${title}`,
+    title: `${C.person.name}, ${title}`,
     description: `${title} of ${C.person.name}, ${C.person.headline}`,
     styles: {
       default: { document: { run: { font: FONT, size: 22, color: INK } } },

@@ -7,8 +7,7 @@ const site = 'ulugbekisoqov.uz';
 
 const person = {
   name: 'Ulugbek Isoqov',
-  headline: 'AI Automation Engineer',
-  focus: 'Python · FastAPI · PostgreSQL · LLM agents · ERP integration',
+  headline: 'Business Automation Engineer',
   location: 'Tashkent, Uzbekistan',
   contacts: [
     { text: 'ulugbekisoqov22@gmail.com', href: 'mailto:ulugbekisoqov22@gmail.com' },
@@ -36,23 +35,12 @@ const education = {
   dates: '2025 – 2029 (expected)',
 };
 
-const languages = 'Uzbek (native) · English (B2, upper-intermediate) · Russian (intermediate)';
+const languages = 'Uzbek (native); English (B2, upper-intermediate); Russian (intermediate)';
 
 const projects = {
-  testday: {
-    name: 'TestDay',
-    tag: 'testday.uz · developer',
-    href: 'https://testday.uz',
-    short:
-      'IELTS practice platform: 287 timed tests on a screen like the real exam, instant band estimates ' +
-      'and an AI speaking examiner; English, Uzbek and Russian.',
-    text:
-      'IELTS practice platform: 287 timed Listening, Reading, Writing and Speaking tests on a screen like ' +
-      'the computer-delivered exam, instant band estimates and an AI speaking examiner; English, Uzbek, Russian.',
-  },
   quizium: {
     name: 'CIFS Support Quizium',
-    tag: 'cifssupport.me · developer and technical support',
+    tag: 'developer and technical support (cifssupport.me)',
     href: 'https://cifssupport.me',
     short: 'Quizzes and mock exams for CIFS students, with listening recordings. TypeScript, Supabase, KaTeX.',
     text: 'Quizzes and mock exams for CIFS students, with listening recordings. TypeScript, Supabase, KaTeX.',
@@ -60,14 +48,15 @@ const projects = {
   nexus: {
     name: 'Market Nexus',
     tag: 'Inha University team project',
-    short: 'Online marketplace in C++ and Qt; I built login, registration, user-data handling and the Qt screens.',
+    short: 'C++ and Qt marketplace; I built login, registration and the screens.',
     text:
       'Online marketplace in C++ and Qt; I implemented login and registration, user-data storage and ' +
       'management, and the Qt interface screens.',
   },
   booking: {
     name: 'Restaurant Booking App',
-    tag: 'desktop application',
+    tag: 'desktop app',
+    short: 'Book restaurant tables on a map. Python, PyQt5, PostgreSQL.',
     text:
       'Customers browse restaurants and cafés on an interactive map and book tables; owners manage ' +
       'venues, tables and booking approvals. Python, PyQt5, PostgreSQL.',
@@ -83,10 +72,9 @@ const projects = {
 // ---------------------------------------------------------------- resume: one page
 const resume = {
   summary:
-    'Main developer of a production AI-agent platform for a Tashkent retail group: Python and FastAPI, ' +
-    'two Telegram bots, 18 scheduled agents, live SAP Business One, 1C, Billz POS and Verifix data. A ' +
-    'written spec for every agent, tests on every commit, built with Claude Code. Student at Inha ' +
-    'University in Tashkent.',
+    'Main developer of a production automation platform for a Tashkent retail group: reporting, staff tasks, ' +
+    'customer complaints, sales leads and accounting checks, run by 18 scheduled AI agents on live SAP Business ' +
+    'One, 1C, Billz POS and Verifix data. Student at Inha University in Tashkent.',
   bullets: [
     'Built the company’s Digital Command Center as main developer (284 of 302 commits): FastAPI, ' +
       'PostgreSQL, two Telegram bots and 18 scheduled agents; 110,411 automated actions in 16 weeks.',
@@ -105,7 +93,7 @@ const resume = {
     'Built OMAI, a warehouse-management service (FastAPI, SQLAlchemy, Telegram Mini Apps) with blind ' +
       'counts and second-person recounts; 72 automated tests.',
   ],
-  projects: ['testday', 'quizium', 'nexus'],
+  projects: ['quizium', 'nexus', 'booking'],
   skills: [
     ['Languages', 'Python, SQL, JavaScript (Node.js), TypeScript, Rust, PowerShell, C, C++'],
     ['Backend and AI', 'FastAPI, SQLAlchemy, PostgreSQL; LLM tool calling, text-to-SQL, vision, speech-to-text'],
@@ -116,7 +104,7 @@ const resume = {
 // ---------------------------------------------------------------- CV: two pages
 const cv = {
   profile:
-    'I build and run AI agents that do real work inside a business. Since August 2026 I have been the main ' +
+    'I automate the daily work of a business with AI agents. Since August 2026 I have been the main ' +
     'developer of EMJIEM’s Digital Command Center, a Python platform that runs management reporting, staff ' +
     'reports, tasks, customer complaints, lead search and accounting checks on live SAP Business One, 1C, ' +
     'Billz POS and Verifix data. Every agent has a written spec, every commit passes tests, and the work ' +
@@ -127,9 +115,9 @@ const cv = {
     ['110,411', 'automated actions'],
     ['18', 'scheduled agents'],
     ['81', 'days in a row, brief on time'],
-    ['284', 'of 302 commits'],
-    ['128', 'tests gate every commit'],
+    ['390', 'staff reports accepted'],
     ['24', 'of 24 complaints resolved'],
+    ['284', 'of 302 commits'],
   ],
   groups: [
     ['Platform and architecture', [
@@ -191,7 +179,7 @@ const cv = {
         'Director on 9 Dec 2026.',
     ]],
   ],
-  projects: ['testday', 'quizium', 'nexus', 'booking', 'ascii'],
+  projects: ['quizium', 'nexus', 'booking', 'ascii'],
   skills: [
     ['Languages', 'Python, SQL, JavaScript / Node.js, TypeScript, Rust, PowerShell, C, C++, HTML/CSS'],
     ['Backend', 'FastAPI, Uvicorn, httpx, Pydantic, psycopg 3, SQLAlchemy, APScheduler, Express, Axum'],
