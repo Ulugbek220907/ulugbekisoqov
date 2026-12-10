@@ -3,28 +3,26 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Ulugbek Isoqov</title>
-  <meta name="description" content="Ulugbek Isoqov builds learning tools, including TestDay, an IELTS practice platform in English, Uzbek and Russian.">
+  <title>Ulugbek Isoqov · AI Automation Engineer, Tashkent</title>
+  <meta name="description" content="Ulugbek Isoqov builds AI agents and backend systems in Python. Main developer of a production AI-agent platform on live SAP Business One, 1C, Billz and Verifix data. Tashkent, Uzbekistan.">
   <link rel="canonical" href="https://ulugbekisoqov.uz/">
-  <meta name="theme-color" content="#15123a">
+  <meta name="theme-color" content="#0c0d0c">
+  <meta name="color-scheme" content="dark">
 
-  <meta property="og:type" content="website">
+  <meta property="og:type" content="profile">
   <meta property="og:url" content="https://ulugbekisoqov.uz/">
-  <meta property="og:title" content="Ulugbek Isoqov">
-  <meta property="og:description" content="I build learning tools that people use every day.">
+  <meta property="og:title" content="Ulugbek Isoqov · AI Automation Engineer">
+  <meta property="og:description" content="AI agents that do real work inside a business: Python, FastAPI, PostgreSQL and live ERP data. 110,411 automated actions in 16 weeks.">
   <meta property="og:image" content="https://ulugbekisoqov.uz/og.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Ulugbek Isoqov, AI Automation Engineer, Tashkent">
   <meta name="twitter:card" content="summary_large_image">
 
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-  <link rel="preload" as="image" href="/night-sky.webp">
-  <link rel="preload" as="image" href="/trees.webp">
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,300..800&display=swap">
+  <link rel="preload" href="/fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/geist-mono.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/styles.css">
 
   <script type="application/ld+json">
@@ -33,128 +31,382 @@
     "@type": "Person",
     "name": "Ulugbek Isoqov",
     "url": "https://ulugbekisoqov.uz/",
-    "image": "https://ulugbekisoqov.uz/avatar.jpg",
-    "sameAs": ["https://github.com/ulugbek220907", "https://testday.uz/"]
+    "jobTitle": "AI Automation Engineer",
+    "email": "mailto:ulugbekisoqov22@gmail.com",
+    "address": { "@type": "PostalAddress", "addressLocality": "Tashkent", "addressCountry": "UZ" },
+    "worksFor": { "@type": "Organization", "name": "EMJIEM LLC" },
+    "affiliation": { "@type": "CollegeOrUniversity", "name": "Inha University in Tashkent" },
+    "knowsLanguage": ["uz", "en", "ru"],
+    "knowsAbout": ["Python", "FastAPI", "PostgreSQL", "LLM agents", "SAP Business One integration"],
+    "sameAs": ["https://github.com/Ulugbek220907", "https://www.linkedin.com/in/ulugbekisoqov22"]
   }
   </script>
 </head>
 <body>
-  <a class="skip" href="#work">Skip to content</a>
+  <a class="skip" href="#main">Skip to content</a>
 
-  <header class="hero">
-    <div class="scene" aria-hidden="true">
-      <img class="scene-layer" src="/night-sky.webp" alt="" width="736" height="1308" fetchpriority="high">
-      <p class="hero-name">Ulugbek<br>Isoqov</p>
-      <img class="scene-layer scene-trees" src="/trees.webp" alt="" width="736" height="1308">
-    </div>
-
-    <nav class="top wrap" aria-label="Main">
-      <a class="top-home" href="/">ulugbekisoqov.uz</a>
-      <div class="top-links">
-        <a href="#work">Work</a>
-        <a href="#contact">Contact</a>
-      </div>
+  <header class="bar" id="top">
+    <a class="bar-mark" href="#main" aria-label="Ulugbek Isoqov, back to the top">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10.5"/><path d="M12 12 19.2 16.2"/></svg>
+      <span>Ulugbek Isoqov</span>
+    </a>
+    <nav class="bar-nav" id="menu" aria-label="Main">
+      <a href="#work">Work</a>
+      <a href="#day">Day</a>
+      <a href="#products">Products</a>
+      <a href="#profile">Profile</a>
+      <a href="#cv">CV</a>
+      <a href="#contact">Contact</a>
     </nav>
-
-    <div class="hero-foot wrap">
-      <h1 class="visually-hidden">Ulugbek Isoqov</h1>
-      <p class="hero-line">Developer in Uzbekistan. I build TestDay and Quizium.</p>
-      <div class="hero-actions">
-        <a class="btn btn-light" href="#work">See my work</a>
-        <a class="btn btn-clear" href="#contact">Contact me</a>
-      </div>
-    </div>
+    <p class="bar-time"><span class="pulse" aria-hidden="true"></span>Tashkent <time data-clock>UTC+5</time></p>
+    <button class="bar-toggle" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
   </header>
 
-  <main id="work" class="wrap">
-    <h2 class="visually-hidden">About me and my work</h2>
-    <div class="bento">
+  <main id="main">
 
-      <section class="tile t-intro" aria-label="About">
-        <p class="intro-big">I build learning tools that people use every day.</p>
-        <!-- EDIT: make this your own story -->
-        <p class="intro-small">I’m Ulugbek, a developer from Uzbekistan. I design and build products end to end, from the interface and the backend to the content that makes them useful. My tools work in Uzbek and Russian as well as English, because the people I build for switch between all three.</p>
-      </section>
-
-      <figure class="tile t-avatar">
-        <!-- Profile picture: put a square image in the repo root as avatar.jpg -->
-        <img src="/avatar.jpg" alt="Ulugbek’s profile picture, the King of Spades" width="400" height="400" loading="lazy" decoding="async" onerror="this.parentNode.classList.add('is-empty');this.remove()">
-        <span class="avatar-fallback" aria-hidden="true">♠</span>
-      </figure>
-
-      <section class="tile t-clock" aria-label="My local time">
-        <p class="clock-time"><time id="clock">--:--</time></p>
-        <p class="clock-note">My local time, for when you write.</p>
-        <p class="clock-label"><span id="clock-part">Local time</span> in Uzbekistan, UTC+5</p>
-      </section>
-
-      <article class="tile t-testday">
-        <div class="tile-head">
-          <h3>TestDay</h3>
-          <p class="tile-lede">IELTS practice tests on a screen like the real exam.</p>
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-top">
+        <p class="label hero-label">AI Automation Engineer<br>Tashkent, Uzbekistan</p>
+        <div class="hero-intro">
+          <p class="lede">I build AI agents that do real work inside a business: Python services on live SAP Business One, 1C, Billz and Verifix data, each with a written spec and tests on every commit.</p>
+          <p class="actions">
+            <a class="btn btn-solid" href="#cv">CV and resume</a>
+            <a class="btn btn-line" href="mailto:ulugbekisoqov22@gmail.com">Email me</a>
+          </p>
         </div>
-        <table class="modules">
-          <caption class="visually-hidden">What TestDay offers for each IELTS module</caption>
-          <thead>
-            <tr><th scope="col">Module</th><th scope="col">Exam time</th><th scope="col">On TestDay</th></tr>
-          </thead>
-          <tbody>
-            <tr><th scope="row">Listening</th><td>30 min</td><td>Timed test with an instant band estimate</td></tr>
-            <tr><th scope="row">Reading</th><td>60 min</td><td>Academic passages with explained answers</td></tr>
-            <tr><th scope="row">Writing</th><td>60 min</td><td>Writing checker and band calculator</td></tr>
-            <tr><th scope="row">Speaking</th><td>11–14 min</td><td>AI examiner</td></tr>
-          </tbody>
-        </table>
-        <div class="tile-foot">
-          <p>Five free tests per module, in English, Uzbek and Russian.</p>
-          <a class="btn btn-ink" href="https://testday.uz" target="_blank" rel="noopener">Open testday.uz</a>
-        </div>
-      </article>
+      </div>
 
-      <article class="tile t-quiz">
-        <div class="tile-head">
-          <h3>Quizium</h3>
-          <!-- EDIT: describe CIFS Support / Quizium in your own words -->
-          <p class="tile-lede">Quizzes and study support for CIFS students. Practise with question sets and see the right answer straight away.</p>
-        </div>
-        <div class="quiz" aria-hidden="true">
-          <p>What is 15% of 240?</p>
-          <ul><li>24</li><li>30</li><li class="is-right">36</li><li>42</li></ul>
-        </div>
-        <a class="tile-link" href="https://cifssupport.me" target="_blank" rel="noopener">Open cifssupport.me</a>
-      </article>
+      <div class="hero-base">
+      <h1 class="hero-name" id="hero-title">
+        <span class="line"><span>Ulugbek</span></span>
+        <span class="line line-2"><span>Isoqov</span></span>
+      </h1>
 
-      <figure class="tile t-quote t-proverb">
-        <blockquote>Eat and drink with your relatives; do business with strangers.</blockquote>
-        <figcaption>Greek proverb</figcaption>
-      </figure>
+      <dl class="hero-facts">
+        <div><dt>Role</dt><dd>IT Specialist / AI Agent Builder, EMJIEM&nbsp;LLC</dd></div>
+        <div><dt>Since</dt><dd>August 2026</dd></div>
+        <div><dt>Study</dt><dd>BSc at Inha University in Tashkent, <span class="nw">2025–2029</span></dd></div>
+        <div><dt>Languages</dt><dd>Uzbek, English, Russian</dd></div>
+      </dl>
+      </div>
+    </section>
 
-      <figure class="tile t-quote t-gogh">
-        <blockquote>Great things are done by a series of small things brought together.</blockquote>
-        <figcaption>Vincent van Gogh, 1882</figcaption>
-      </figure>
+    <section class="section record wrap" id="record" aria-labelledby="record-title">
+      <header class="sec-head reveal">
+        <p class="label"><span class="idx">01</span>Record</p>
+        <h2 id="record-title">Sixteen weeks in production.</h2>
+        <p class="sec-note">19 Aug – 9 Dec 2026. Counted on 9 Dec from the system’s own logs and git history. No company financial figures are shown.</p>
+      </header>
+      <ul class="figures">
+        <li class="reveal"><span class="fig-n" data-count="110411">110,411</span><span class="fig-l">automated actions logged by the system</span></li>
+        <li class="reveal"><span class="fig-n" data-count="18">18</span><span class="fig-l">AI agents that run on a schedule</span></li>
+        <li class="reveal"><span class="fig-n" data-count="81">81</span><span class="fig-l">days in a row the 08:00 brief arrived; 109 of 113 days overall</span></li>
+        <li class="reveal"><span class="fig-n" data-count="284">284</span><span class="fig-l">of the platform’s 302 commits are mine</span></li>
+        <li class="reveal"><span class="fig-n" data-count="128">128</span><span class="fig-l">automated tests run before every commit</span></li>
+        <li class="reveal"><span class="fig-n" data-count="24">24</span><span class="fig-l">of 24 customer complaints resolved in Nov–Dec, median 1.6 hours</span></li>
+      </ul>
+    </section>
 
-      <section id="contact" class="tile t-contact" aria-labelledby="contact-title">
+    <section class="section work wrap" id="work" aria-labelledby="work-title">
+      <header class="sec-head reveal">
+        <p class="label"><span class="idx">02</span>Work</p>
+        <h2 id="work-title">A command center for three businesses.</h2>
+        <p class="sec-text">EMJIEM LLC runs official Garmin stores, B2B equipment sales and self-service laundries in Tashkent. Reporting to the Director, I am the main developer of the platform that runs their management reporting, staff reports and tasks, customer complaints, lead search and accounting checks: one FastAPI service with PostgreSQL, two Telegram bots and 18 scheduled agents, used by 13 people.</p>
+      </header>
+
+      <ol class="modules">
+        <li class="reveal">
+          <span class="mod-n">01</span>
+          <h3 class="mod-t">AI analyst</h3>
+          <p class="mod-d">The owner asks in plain words; a tool-calling agent looks it up in SAP, 1C, Billz and Verifix. SAP questions become one SELECT over typed views, checked by an AST guard and run by a read-only role.</p>
+          <p class="mod-f">4 s timeout · 200-row cap</p>
+        </li>
+        <li class="reveal">
+          <span class="mod-n">02</span>
+          <h3 class="mod-t">SAP gateway</h3>
+          <p class="mod-d">The ERP owner allowed no direct database access, so I designed a read-only Node.js gateway with fixed tools and a PowerShell push every 30 minutes. ERP credentials stay on the ERP server.</p>
+          <p class="mod-f">36,608 rows received</p>
+        </li>
+        <li class="reveal">
+          <span class="mod-n">03</span>
+          <h3 class="mod-t">Owner’s 08:00 brief</h3>
+          <p class="mod-d">A designed one-page brief every morning: the month’s goals, tasks, who has not reported, sales and payments. Jinja2, WeasyPrint and PDFium, with a text fallback.</p>
+          <p class="mod-f">109 of 113 days</p>
+        </li>
+        <li class="reveal">
+          <span class="mod-n">04</span>
+          <h3 class="mod-t">Scheduler</h3>
+          <p class="mod-d">I moved every scheduled job into the API. Each run claims its day in the database, so a restart never runs a job twice or loses it; three cron services were retired.</p>
+          <p class="mod-f">28 of 28 days</p>
+        </li>
+        <li class="reveal">
+          <span class="mod-n">05</span>
+          <h3 class="mod-t">Staff reports and tasks</h3>
+          <p class="mod-d">Daily reports with AI classification and voice-to-text, closed at 22:00 with KPI scoring. A task register with proof of work and an escalation ladder; an AI checker approves routine cases, with one-tap undo.</p>
+          <p class="mod-f">390 reports accepted</p>
+        </li>
+        <li class="reveal">
+          <span class="mod-n">06</span>
+          <h3 class="mod-t">Customer complaints</h3>
+          <p class="mod-d">QR-code pages in Uzbek, Russian and English turn a complaint into a ticket for the right department, with hourly follow-ups.</p>
+          <p class="mod-f">24 of 24 resolved · median 1.6 h</p>
+        </li>
+        <li class="reveal">
+          <span class="mod-n">07</span>
+          <h3 class="mod-t">Lead search</h3>
+          <p class="mod-d">Government tenders from the UzEx API and B2B leads, qualified by an LLM with a second check pass. When paid search quotas ran out, I built our own index of 11 news sites and 5 Telegram channels.</p>
+          <p class="mod-f">About $3 a month</p>
+        </li>
+        <li class="reveal">
+          <span class="mod-n">08</span>
+          <h3 class="mod-t">Accounting checks</h3>
+          <p class="mod-d">A SAP–1C–Billz discrepancy workbook for accounting every working day, a cheque-by-cheque Billz-to-SAP check and a 1C-to-SAP supplier-debt comparison.</p>
+          <p class="mod-f">32 workbooks sent</p>
+        </li>
+        <li class="reveal">
+          <span class="mod-n">09</span>
+          <h3 class="mod-t">Access and security</h3>
+          <p class="mod-d">IT sees no company figures, me included. Data access is granted per person; the owner is told every time and can revoke it in one tap. A kill switch stops both bots without a deploy.</p>
+          <p class="mod-f">11 review issues fixed</p>
+        </li>
+      </ol>
+
+      <article class="aside reveal" aria-labelledby="omai-title">
         <div>
-          <h2 id="contact-title">Have an idea or a project? Let’s talk.</h2>
-          <p>I’m open to collaborations, freelance work and feedback on TestDay.</p>
+          <p class="label">Also built · 23 Nov – 2 Dec 2026</p>
+          <h3 id="omai-title">OMAI, a warehouse manager</h3>
         </div>
-        <!-- EDIT: add Telegram / email / LinkedIn, e.g.
-             <li><a href="https://t.me/your_handle" target="_blank" rel="noopener">Telegram</a></li>
-             <li><a href="mailto:hello@ulugbekisoqov.uz">hello@ulugbekisoqov.uz</a></li> -->
-        <ul class="contact-links">
-          <li><a href="https://github.com/ulugbek220907" target="_blank" rel="noopener">GitHub</a></li>
-          <li><a href="https://testday.uz" target="_blank" rel="noopener">testday.uz</a></li>
-          <li><a href="https://cifssupport.me" target="_blank" rel="noopener">cifssupport.me</a></li>
-        </ul>
+        <div>
+          <p>A separate service for stock control in Telegram Mini Apps: blind counts, recounts by a second person, transfers with blind receipt and role-based approvals. It reads the core database only through narrow feed functions.</p>
+          <ul class="chips" aria-label="OMAI in numbers">
+            <li>FastAPI</li>
+            <li>SQLAlchemy</li>
+            <li>PostgreSQL</li>
+            <li>27 commits</li>
+            <li>72 tests</li>
+            <li>18 warehouses, 696 items</li>
+          </ul>
+        </div>
+      </article>
+    </section>
+
+    <section class="section day wrap" id="day" aria-labelledby="day-title">
+      <div class="day-text">
+        <header class="sec-head reveal">
+          <p class="label"><span class="idx">03</span>A working day</p>
+          <h2 id="day-title">What runs on its own.</h2>
+          <p class="sec-text">The daily schedule of the system, in Tashkent time. The hand on the dial shows the time there now.</p>
+        </header>
+        <ol class="day-list reveal">
+          <li data-h="8"><time>08:00</time><span>Owner’s brief; leads handed to sales</span></li>
+          <li data-h="9"><time>09:00</time><span>Discrepancy workbook to accounting</span></li>
+          <li data-h="14"><time>14:00</time><span>Staff reports open</span></li>
+          <li data-h="15"><time>15:00</time><span>Lead check-in with sales</span></li>
+          <li data-h="16"><time>16:00</time><span>Report request</span></li>
+          <li data-h="17"><time>17:00</time><span>Report reminder</span></li>
+          <li data-h="22"><time>22:00</time><span>Reports close, KPI scored</span></li>
+          <li class="day-key day-key-a"><span class="key" aria-hidden="true"></span><span>09:00–20:00 · hourly complaint follow-ups</span></li>
+          <li class="day-key day-key-b"><span class="key" aria-hidden="true"></span><span>14:00–22:00 · staff report window</span></li>
+          <li class="day-key day-key-i"><span class="key" aria-hidden="true"></span><span>Every 3 hours · news and Telegram index</span></li>
+        </ol>
+        <p class="day-next" hidden>Next on the schedule: <strong data-next-time></strong> <span data-next-what></span>, <span data-next-in></span>.</p>
+      </div>
+      <figure class="dial reveal">
+        <svg class="dial-svg" viewBox="-250 -250 500 500" role="img" aria-labelledby="dial-title dial-desc"><title id="dial-title">A working day in the system, on a 24-hour dial</title><desc id="dial-desc">Midnight is at the top. Dots mark the scheduled jobs listed next to the dial; the two arcs mark the complaint follow-up window, 09:00 to 20:00, and the staff report window, 14:00 to 22:00. The hand shows the current time in Tashkent.</desc><circle class="dial-rim" r="238"/><path class="dial-tick-q" d="M15.24 -232.5L15.57 -237.49M30.41 -231.01L31.07 -235.96M45.46 -228.52L46.43 -233.43M74.9 -220.63L76.5 -225.37M89.17 -215.26L91.08 -219.88M103.05 -208.97L105.26 -213.46M129.45 -193.73L132.23 -197.89M141.84 -184.85L144.89 -188.82M153.63 -175.18L156.92 -178.94M175.18 -153.63L178.94 -156.92M184.85 -141.84L188.82 -144.89M193.73 -129.45L197.89 -132.23M208.97 -103.05L213.46 -105.26M215.26 -89.17L219.88 -91.08M220.63 -74.9L225.37 -76.5M228.52 -45.46L233.43 -46.43M231.01 -30.41L235.96 -31.07M232.5 -15.24L237.49 -15.57M232.5 15.24L237.49 15.57M231.01 30.41L235.96 31.07M228.52 45.46L233.43 46.43M220.63 74.9L225.37 76.5M215.26 89.17L219.88 91.08M208.97 103.05L213.46 105.26M193.73 129.45L197.89 132.23M184.85 141.84L188.82 144.89M175.18 153.63L178.94 156.92M153.63 175.18L156.92 178.94M141.84 184.85L144.89 188.82M129.45 193.73L132.23 197.89M103.05 208.97L105.26 213.46M89.17 215.26L91.08 219.88M74.9 220.63L76.5 225.37M45.46 228.52L46.43 233.43M30.41 231.01L31.07 235.96M15.24 232.5L15.57 237.49M-15.24 232.5L-15.57 237.49M-30.41 231.01L-31.07 235.96M-45.46 228.52L-46.43 233.43M-74.9 220.63L-76.5 225.37M-89.17 215.26L-91.08 219.88M-103.05 208.97L-105.26 213.46M-129.45 193.73L-132.23 197.89M-141.84 184.85L-144.89 188.82M-153.63 175.18L-156.92 178.94M-175.18 153.63L-178.94 156.92M-184.85 141.84L-188.82 144.89M-193.73 129.45L-197.89 132.23M-208.97 103.05L-213.46 105.26M-215.26 89.17L-219.88 91.08M-220.63 74.9L-225.37 76.5M-228.52 45.46L-233.43 46.43M-231.01 30.41L-235.96 31.07M-232.5 15.24L-237.49 15.57M-232.5 -15.24L-237.49 -15.57M-231.01 -30.41L-235.96 -31.07M-228.52 -45.46L-233.43 -46.43M-220.63 -74.9L-225.37 -76.5M-215.26 -89.17L-219.88 -91.08M-208.97 -103.05L-213.46 -105.26M-193.73 -129.45L-197.89 -132.23M-184.85 -141.84L-188.82 -144.89M-175.18 -153.63L-178.94 -156.92M-153.63 -175.18L-156.92 -178.94M-141.84 -184.85L-144.89 -188.82M-129.45 -193.73L-132.23 -197.89M-103.05 -208.97L-105.26 -213.46M-89.17 -215.26L-91.08 -219.88M-74.9 -220.63L-76.5 -225.37M-45.46 -228.52L-46.43 -233.43M-30.41 -231.01L-31.07 -235.96M-15.24 -232.5L-15.57 -237.49"/><path class="dial-tick-h" d="M58.49 -218.3L61.6 -229.89M113 -195.72L119 -206.11M159.81 -159.81L168.29 -168.29M195.72 -113L206.11 -119M218.3 -58.49L229.89 -61.6M218.3 58.49L229.89 61.6M195.72 113L206.11 119M159.81 159.81L168.29 168.29M113 195.72L119 206.11M58.49 218.3L61.6 229.89M-58.49 218.3L-61.6 229.89M-113 195.72L-119 206.11M-159.81 159.81L-168.29 168.29M-195.72 113L-206.11 119M-218.3 58.49L-229.89 61.6M-218.3 -58.49L-229.89 -61.6M-195.72 -113L-206.11 -119M-159.81 -159.81L-168.29 -168.29M-113 -195.72L-119 -206.11M-58.49 -218.3L-61.6 -229.89"/><path class="dial-tick-m" d="M0 -216L0 -238M216 0L238 0M0 216L0 238M-216 0L-238 0"/><text class="dial-num" x="0" y="-198">00</text><text class="dial-num" x="140.01" y="-140.01">03</text><text class="dial-num" x="198" y="0">06</text><text class="dial-num" x="140.01" y="140.01">09</text><text class="dial-num" x="0" y="198">12</text><text class="dial-num" x="-140.01" y="140.01">15</text><text class="dial-num" x="-198" y="0">18</text><text class="dial-num" x="-140.01" y="-140.01">21</text><path class="dial-arc dial-arc-a" d="M113.14 113.14A160 160 0 0 1 -138.56 -80"/><path class="dial-arc dial-arc-b" d="M-73 126.44A146 146 0 0 1 -73 -126.44"/><circle class="dial-index" r="131"/><circle class="dial-ev" data-h="8" cx="154.15" cy="89" r="5"/><circle class="dial-ev" data-h="9" cx="125.87" cy="125.87" r="5"/><circle class="dial-ev" data-h="14" cx="-89" cy="154.15" r="5"/><circle class="dial-ev" data-h="15" cx="-125.87" cy="125.87" r="5"/><circle class="dial-ev" data-h="16" cx="-154.15" cy="89" r="5"/><circle class="dial-ev" data-h="17" cx="-171.93" cy="46.07" r="5"/><circle class="dial-ev" data-h="22" cx="-89" cy="-154.15" r="5"/><g class="dial-hand"><g class="dial-trail"><path d="M0 0L-144.89 -188.82A238 238 0 0 1 -135.9 -195.38Z" fill-opacity="0.0008"/><path d="M0 0L-135.9 -195.38A238 238 0 0 1 -126.62 -201.52Z" fill-opacity="0.0033"/><path d="M0 0L-126.62 -201.52A238 238 0 0 1 -117.07 -207.22Z" fill-opacity="0.0073"/><path d="M0 0L-117.07 -207.22A238 238 0 0 1 -107.26 -212.46Z" fill-opacity="0.0131"/><path d="M0 0L-107.26 -212.46A238 238 0 0 1 -97.21 -217.24Z" fill-opacity="0.0204"/><path d="M0 0L-97.21 -217.24A238 238 0 0 1 -86.95 -221.55Z" fill-opacity="0.0294"/><path d="M0 0L-86.95 -221.55A238 238 0 0 1 -76.5 -225.37Z" fill-opacity="0.04"/><path d="M0 0L-76.5 -225.37A238 238 0 0 1 -65.89 -228.7Z" fill-opacity="0.0522"/><path d="M0 0L-65.89 -228.7A238 238 0 0 1 -55.13 -231.53Z" fill-opacity="0.0661"/><path d="M0 0L-55.13 -231.53A238 238 0 0 1 -44.25 -233.85Z" fill-opacity="0.0816"/><path d="M0 0L-44.25 -233.85A238 238 0 0 1 -33.27 -235.66Z" fill-opacity="0.0988"/><path d="M0 0L-33.27 -235.66A238 238 0 0 1 -22.22 -236.96Z" fill-opacity="0.1176"/><path d="M0 0L-22.22 -236.96A238 238 0 0 1 -11.12 -237.74Z" fill-opacity="0.138"/><path d="M0 0L-11.12 -237.74A238 238 0 0 1 0.0 -238.0Z" fill-opacity="0.16"/></g><line x1="0" y1="-70" x2="0" y2="-236"/><circle cy="-236" r="4.5"/></g><text class="dial-time" x="0" y="10" data-clock>UTC+5</text><text class="dial-zone" x="0" y="40">TASHKENT · UTC+5</text></svg>
+      </figure>
+    </section>
+
+    <section class="section method wrap" id="method" aria-labelledby="method-title">
+      <header class="sec-head reveal">
+        <p class="label"><span class="idx">04</span>Method</p>
+        <h2 id="method-title">How I build.</h2>
+      </header>
+      <ol class="principles">
+        <li class="reveal">
+          <h3>Spec first</h3>
+          <p>Every agent starts as a written specification: 40 of them, plus a handover README with a dated change log.</p>
+        </li>
+        <li class="reveal">
+          <h3>Tests gate every commit</h3>
+          <p>A 128-test self-check suite and pyflakes run before every commit, and production checks are read-only.</p>
+        </li>
+        <li class="reveal">
+          <h3>Least privilege</h3>
+          <p>Read-only roles, fixed gateway tools and per-person data grants. ERP credentials stay on the ERP server.</p>
+        </li>
+        <li class="reveal">
+          <h3>AI-assisted, verified</h3>
+          <p>I build with Claude Code: 237 of my 284 core commits were made with the agent, each verified by the test suite before deploy.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section class="section products wrap" id="products" aria-labelledby="products-title">
+      <header class="sec-head reveal">
+        <p class="label"><span class="idx">05</span>Products</p>
+        <h2 id="products-title">Learning tools.</h2>
+      </header>
+
+      <article class="product reveal" aria-labelledby="testday-title">
+        <figure class="product-shot">
+          <img src="/img/testday-1600.webp" srcset="/img/testday-800.webp 800w, /img/testday-1600.webp 1600w" sizes="(min-width: 1000px) 58vw, 100vw" width="1600" height="1000" loading="lazy" decoding="async" alt="TestDay home page: the headline ‘IELTS practice like test day’ above Listening, Reading, Writing and Speaking tests, each with a Start free button.">
+        </figure>
+        <div class="product-text">
+          <p class="label">testday.uz · Developer</p>
+          <h3 id="testday-title">TestDay</h3>
+          <p>IELTS practice on a screen like the computer-delivered exam: timed tests, instant band estimates, explained answers and an AI speaking examiner, in English, Uzbek and Russian.</p>
+          <dl class="spec">
+            <div><dt>Listening</dt><dd>56 tests</dd></div>
+            <div><dt>Reading</dt><dd>96 tests</dd></div>
+            <div><dt>Writing</dt><dd>35 tests</dd></div>
+            <div><dt>Speaking</dt><dd>100 tests</dd></div>
+            <div><dt>Free</dt><dd>5 per module</dd></div>
+          </dl>
+          <a class="link" href="https://testday.uz" target="_blank" rel="noopener">Open testday.uz<span class="visually-hidden"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+
+      <article class="product product-plain reveal" aria-labelledby="quizium-title">
+        <div class="product-head">
+          <p class="label">cifssupport.me · Developer and technical support</p>
+          <h3 id="quizium-title">CIFS Support Quizium</h3>
+        </div>
+        <div class="product-text">
+          <p>Quizzes and mock exams for CIFS students, with listening recordings and notes saved on the device. Subjects include Foundations of Economics and Argumentation.</p>
+          <dl class="spec">
+            <div><dt>Stack</dt><dd>TypeScript, Supabase, KaTeX</dd></div>
+          </dl>
+          <a class="link" href="https://cifssupport.me" target="_blank" rel="noopener">Open cifssupport.me<span class="visually-hidden"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+    </section>
+
+    <div class="paper">
+      <section class="section profile wrap" id="profile" aria-labelledby="profile-title">
+        <header class="sec-head reveal">
+          <p class="label"><span class="idx">06</span>Profile</p>
+          <h2 id="profile-title">Experience, education, skills.</h2>
+        </header>
+
+        <div class="rows">
+          <div class="row reveal">
+            <h3 class="row-k">Experience</h3>
+            <div class="row-v">
+              <p class="row-title">IT Specialist / AI Agent Builder</p>
+              <p class="row-meta">EMJIEM LLC, Tashkent · Aug 2026 – Present</p>
+              <p>Reporting directly to the Director, I built and run the company’s core system for 13 active users, from the Director to sales, warehouse, accounting and laundry staff.</p>
+            </div>
+          </div>
+          <div class="row reveal">
+            <h3 class="row-k">Education</h3>
+            <div class="row-v">
+              <p class="row-title">BSc, Information and Communication Engineering</p>
+              <p class="row-meta">Inha University in Tashkent · 2025 – 2029 (expected)</p>
+            </div>
+          </div>
+          <div class="row reveal">
+            <h3 class="row-k">Earlier projects</h3>
+            <div class="row-v">
+              <div class="sub">
+                <p class="row-title">Market Nexus</p>
+                <p>Inha University team project: an online marketplace in C++ and Qt. I built login and registration, user-data storage and the Qt screens.</p>
+              </div>
+              <div class="sub">
+                <p class="row-title">Restaurant Booking App</p>
+                <p>Desktop app: customers find restaurants and cafés on a map and book tables; owners manage venues, tables and approvals. Python, PyQt5, PostgreSQL.</p>
+              </div>
+              <div class="sub">
+                <p class="row-title"><a href="https://github.com/Ulugbek220907/Image-to-ASCII-two-character-art-" target="_blank" rel="noopener">Image-to-ASCII Art Converter<span class="visually-hidden"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></p>
+                <p>C program that converts images into ASCII art with a two-character shading scheme.</p>
+              </div>
+            </div>
+          </div>
+          <div class="row reveal">
+            <h3 class="row-k">Languages</h3>
+            <div class="row-v">
+              <dl class="langs">
+                <div><dt>Uzbek</dt><dd>Native</dd></div>
+                <div><dt>English</dt><dd>B2, upper-intermediate</dd></div>
+                <div><dt>Russian</dt><dd>Intermediate</dd></div>
+              </dl>
+            </div>
+          </div>
+          <div class="row reveal">
+            <h3 class="row-k">Skills</h3>
+            <div class="row-v">
+              <dl class="skills">
+                <div><dt>Languages</dt><dd>Python, SQL, JavaScript / Node.js, TypeScript, Rust, PowerShell, C, C++, HTML/CSS</dd></div>
+                <div><dt>Backend</dt><dd>FastAPI, Uvicorn, httpx, Pydantic, psycopg 3, SQLAlchemy, APScheduler, Express, Axum</dd></div>
+                <div><dt>Databases</dt><dd>PostgreSQL schema design, views, roles and grants, SECURITY DEFINER, full-text search</dd></div>
+                <div><dt>AI and LLM</dt><dd>Tool-calling agents, guarded text-to-SQL (sqlglot), vision, speech-to-text, OpenRouter models</dd></div>
+                <div><dt>Integrations</dt><dd>SAP Business One, 1C (OData), Billz, Verifix, Google Sheets, Telegram Bot API and Mini Apps</dd></div>
+                <div><dt>Infrastructure</dt><dd>Render (Docker, managed PostgreSQL), GitHub, systemd, Windows Task Scheduler, Vercel</dd></div>
+                <div><dt>Documents</dt><dd>WeasyPrint, openpyxl, python-docx, Vega-Lite, Graphviz; UI in Dioxus (WebAssembly) and Qt</dd></div>
+              </dl>
+            </div>
+          </div>
+        </div>
       </section>
 
+      <section class="section cv wrap" id="cv" aria-labelledby="cv-title">
+        <header class="sec-head reveal">
+          <p class="label"><span class="idx">07</span>CV</p>
+          <h2 id="cv-title">CV and resume.</h2>
+          <p class="sec-text">The same facts at two lengths. PDF to read, Word for application forms.</p>
+        </header>
+        <div class="docs">
+          <article class="doc reveal" aria-labelledby="doc-resume">
+            <a class="doc-page" href="/cv/Ulugbek-Isoqov-Resume.pdf" tabindex="-1" aria-hidden="true">
+              <img src="/img/resume-page.webp" width="600" height="850" loading="lazy" decoding="async" alt="">
+            </a>
+            <div class="doc-text">
+              <h3 id="doc-resume">Resume <span>One page</span></h3>
+              <p class="doc-links">
+                <a href="/cv/Ulugbek-Isoqov-Resume.pdf" download>PDF<span class="doc-size">116 KB</span></a>
+                <a href="/cv/Ulugbek-Isoqov-Resume.docx" download>Word<span class="doc-size">11 KB</span></a>
+              </p>
+            </div>
+          </article>
+          <article class="doc reveal" aria-labelledby="doc-cv">
+            <a class="doc-page" href="/cv/Ulugbek-Isoqov-CV.pdf" tabindex="-1" aria-hidden="true">
+              <img src="/img/cv-page.webp" width="600" height="850" loading="lazy" decoding="async" alt="">
+            </a>
+            <div class="doc-text">
+              <h3 id="doc-cv">CV <span>Two pages</span></h3>
+              <p class="doc-links">
+                <a href="/cv/Ulugbek-Isoqov-CV.pdf" download>PDF<span class="doc-size">167 KB</span></a>
+                <a href="/cv/Ulugbek-Isoqov-CV.docx" download>Word<span class="doc-size">13 KB</span></a>
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
     </div>
+
+    <section class="section contact wrap" id="contact" aria-labelledby="contact-title">
+      <div class="contact-text">
+        <p class="label reveal"><span class="idx">08</span>Contact</p>
+        <h2 id="contact-title" class="reveal">Write to me.</h2>
+        <p class="reveal"><a class="mail" href="mailto:ulugbekisoqov22@gmail.com">ulugbekisoqov22@gmail.com</a></p>
+        <ul class="contact-links reveal">
+          <li><a href="https://www.linkedin.com/in/ulugbekisoqov22" target="_blank" rel="noopener">LinkedIn<span class="visually-hidden"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></li>
+          <li><a href="https://github.com/Ulugbek220907" target="_blank" rel="noopener">GitHub<span class="visually-hidden"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></li>
+        </ul>
+        <p class="contact-time reveal">Local time in Tashkent <time data-clock>UTC+5</time></p>
+      </div>
+      <figure class="capsule reveal" aria-hidden="true">
+        <img src="/night-sky.webp" width="736" height="1308" loading="lazy" decoding="async" alt="">
+      </figure>
+    </section>
   </main>
 
-  <footer class="footer wrap">
-    <p>© <span id="year">2026</span> Ulugbek Isoqov</p>
-    <a href="#">Back to the stars</a>
+  <footer class="foot wrap">
+    <p class="foot-word" aria-hidden="true">Isoqov</p>
+    <div class="foot-row">
+      <p>© <span data-year>2026</span> Ulugbek Isoqov</p>
+      <p>Set in Geist and Geist Mono. No cookies, no trackers.</p>
+      <p><a href="#top">Back to top <span aria-hidden="true">↑</span></a></p>
+    </div>
   </footer>
 
   <script src="/script.js" defer></script>
