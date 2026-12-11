@@ -3,28 +3,26 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Ulugbek Isoqov</title>
-  <meta name="description" content="Ulugbek Isoqov builds learning tools, including TestDay, an IELTS practice platform in English, Uzbek and Russian.">
+  <title>Ulugbek Isoqov, Business Automation Engineer</title>
+  <meta name="description" content="Ulugbek Isoqov automates the daily work of a business: reporting, staff tasks, customer complaints, sales leads and accounting checks on live SAP Business One, 1C, Billz and Verifix data. Tashkent, Uzbekistan.">
   <link rel="canonical" href="https://ulugbekisoqov.uz/">
-  <meta name="theme-color" content="#15123a">
+  <meta name="theme-color" content="#0c0d0c">
+  <meta name="color-scheme" content="dark">
 
-  <meta property="og:type" content="website">
+  <meta property="og:type" content="profile">
   <meta property="og:url" content="https://ulugbekisoqov.uz/">
-  <meta property="og:title" content="Ulugbek Isoqov">
-  <meta property="og:description" content="I build learning tools that people use every day.">
+  <meta property="og:title" content="Ulugbek Isoqov, Business Automation Engineer">
+  <meta property="og:description" content="110,411 automated actions in 16 weeks: reporting, staff tasks, complaints, sales leads and accounting checks on live ERP data.">
   <meta property="og:image" content="https://ulugbekisoqov.uz/og.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Ulugbek Isoqov, Business Automation Engineer, Tashkent">
   <meta name="twitter:card" content="summary_large_image">
 
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-  <link rel="preload" as="image" href="/night-sky.webp">
-  <link rel="preload" as="image" href="/trees.webp">
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,300..800&display=swap">
+  <link rel="preload" href="/fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/geist-mono.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/styles.css">
 
   <script type="application/ld+json">
@@ -33,130 +31,250 @@
     "@type": "Person",
     "name": "Ulugbek Isoqov",
     "url": "https://ulugbekisoqov.uz/",
-    "image": "https://ulugbekisoqov.uz/avatar.jpg",
-    "sameAs": ["https://github.com/ulugbek220907", "https://testday.uz/"]
+    "jobTitle": "Business Automation Engineer",
+    "email": "mailto:ulugbekisoqov22@gmail.com",
+    "address": { "@type": "PostalAddress", "addressLocality": "Tashkent", "addressCountry": "UZ" },
+    "worksFor": { "@type": "Organization", "name": "EMJIEM LLC" },
+    "affiliation": { "@type": "CollegeOrUniversity", "name": "Inha University in Tashkent" },
+    "knowsLanguage": ["uz", "en", "ru"],
+    "knowsAbout": ["Business process automation", "AI agents", "Python", "PostgreSQL", "SAP Business One integration"],
+    "sameAs": ["https://github.com/Ulugbek220907", "https://www.linkedin.com/in/ulugbekisoqov22"]
   }
   </script>
 </head>
 <body>
-  <a class="skip" href="#work">Skip to content</a>
+  <a class="skip" href="#main">Skip to content</a>
 
-  <header class="hero">
-    <div class="scene" aria-hidden="true">
-      <img class="scene-layer" src="/night-sky.webp" alt="" width="736" height="1308" fetchpriority="high">
-      <p class="hero-name">Ulugbek<br>Isoqov</p>
-      <img class="scene-layer scene-trees" src="/trees.webp" alt="" width="736" height="1308">
-    </div>
-
-    <nav class="top wrap" aria-label="Main">
-      <a class="top-home" href="/">ulugbekisoqov.uz</a>
-      <div class="top-links">
-        <a href="#work">Work</a>
-        <a href="#contact">Contact</a>
-      </div>
+  <header class="bar" id="top">
+    <a class="bar-mark" href="#main" aria-label="Ulugbek Isoqov, back to the top">Ulugbek Isoqov</a>
+    <nav class="bar-nav" id="menu" aria-label="Main">
+      <a href="#results">Results</a>
+      <a href="#work">Work</a>
+      <a href="#profile">Profile</a>
+      <a href="#projects">Projects</a>
+      <a href="#cv">CV</a>
+      <a href="#contact">Contact</a>
     </nav>
-
-    <div class="hero-foot wrap">
-      <h1 class="visually-hidden">Ulugbek Isoqov</h1>
-      <p class="hero-line">Developer in Uzbekistan. I build TestDay and Quizium.</p>
-      <div class="hero-actions">
-        <a class="btn btn-light" href="#work">See my work</a>
-        <a class="btn btn-clear" href="#contact">Contact me</a>
-      </div>
-    </div>
+    <a class="bar-cta" href="mailto:ulugbekisoqov22@gmail.com">Email me</a>
+    <button class="bar-toggle" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
   </header>
 
-  <main id="work" class="wrap">
-    <h2 class="visually-hidden">About me and my work</h2>
-    <div class="bento">
+  <main id="main" tabindex="-1">
 
-      <section class="tile t-intro" aria-label="About">
-        <p class="intro-big">I build learning tools that people use every day.</p>
-        <!-- EDIT: make this your own story -->
-        <p class="intro-small">I’m Ulugbek, a developer from Uzbekistan. I design and build products end to end, from the interface and the backend to the content that makes them useful. My tools work in Uzbek and Russian as well as English, because the people I build for switch between all three.</p>
-      </section>
-
-      <figure class="tile t-avatar">
-        <!-- Profile picture: put a square image in the repo root as avatar.jpg -->
-        <img src="/avatar.jpg" alt="Ulugbek’s profile picture, the King of Spades" width="400" height="400" loading="lazy" decoding="async" onerror="this.parentNode.classList.add('is-empty');this.remove()">
-        <span class="avatar-fallback" aria-hidden="true">♠</span>
-      </figure>
-
-      <section class="tile t-clock" aria-label="My local time">
-        <p class="clock-time"><time id="clock">--:--</time></p>
-        <p class="clock-note">My local time, for when you write.</p>
-        <p class="clock-label"><span id="clock-part">Local time</span> in Uzbekistan, UTC+5</p>
-      </section>
-
-      <article class="tile t-testday">
-        <div class="tile-head">
-          <h3>TestDay</h3>
-          <p class="tile-lede">IELTS practice tests on a screen like the real exam.</p>
+    <section class="panel hero" id="intro" aria-labelledby="hero-title">
+      <div class="wrap hero-in">
+        <div class="hero-top">
+          <p class="label hero-label">Business Automation Engineer<br>Tashkent, Uzbekistan</p>
+          <div class="hero-intro">
+            <p class="lede">I automate the daily work of a business: reporting, staff tasks, customer complaints, sales leads and accounting checks, on live ERP and point-of-sale data.</p>
+            <p class="actions">
+              <a class="btn btn-solid" href="#cv">CV and resume</a>
+              <a class="btn btn-line" href="mailto:ulugbekisoqov22@gmail.com">Email me</a>
+            </p>
+          </div>
         </div>
-        <table class="modules">
-          <caption class="visually-hidden">What TestDay offers for each IELTS module</caption>
-          <thead>
-            <tr><th scope="col">Module</th><th scope="col">Exam time</th><th scope="col">On TestDay</th></tr>
-          </thead>
-          <tbody>
-            <tr><th scope="row">Listening</th><td>30 min</td><td>Timed test with an instant band estimate</td></tr>
-            <tr><th scope="row">Reading</th><td>60 min</td><td>Academic passages with explained answers</td></tr>
-            <tr><th scope="row">Writing</th><td>60 min</td><td>Writing checker and band calculator</td></tr>
-            <tr><th scope="row">Speaking</th><td>11–14 min</td><td>AI examiner</td></tr>
-          </tbody>
-        </table>
-        <div class="tile-foot">
-          <p>Five free tests per module, in English, Uzbek and Russian.</p>
-          <a class="btn btn-ink" href="https://testday.uz" target="_blank" rel="noopener">Open testday.uz</a>
-        </div>
-      </article>
 
-      <article class="tile t-quiz">
-        <div class="tile-head">
-          <h3>Quizium</h3>
-          <!-- EDIT: describe CIFS Support / Quizium in your own words -->
-          <p class="tile-lede">Quizzes and study support for CIFS students. Practise with question sets and see the right answer straight away.</p>
+        <div class="hero-base">
+          <h1 class="hero-name" id="hero-title">
+            <span class="line"><span>Ulugbek</span></span>
+            <span class="line line-2"><span>Isoqov</span></span>
+          </h1>
+          <dl class="hero-facts">
+            <div><dt>Role</dt><dd>IT Specialist / AI Agent Builder, EMJIEM&nbsp;LLC</dd></div>
+            <div><dt>Since</dt><dd>August 2026</dd></div>
+            <div><dt>Study</dt><dd>BSc at Inha University in Tashkent, <span class="nw">2025–2029</span></dd></div>
+            <div><dt>Languages</dt><dd>Uzbek, English, Russian</dd></div>
+          </dl>
         </div>
-        <div class="quiz" aria-hidden="true">
-          <p>What is 15% of 240?</p>
-          <ul><li>24</li><li>30</li><li class="is-right">36</li><li>42</li></ul>
-        </div>
-        <a class="tile-link" href="https://cifssupport.me" target="_blank" rel="noopener">Open cifssupport.me</a>
-      </article>
+      </div>
+    </section>
 
-      <figure class="tile t-quote t-proverb">
-        <blockquote>Eat and drink with your relatives; do business with strangers.</blockquote>
-        <figcaption>Greek proverb</figcaption>
-      </figure>
-
-      <figure class="tile t-quote t-gogh">
-        <blockquote>Great things are done by a series of small things brought together.</blockquote>
-        <figcaption>Vincent van Gogh, 1882</figcaption>
-      </figure>
-
-      <section id="contact" class="tile t-contact" aria-labelledby="contact-title">
-        <div>
-          <h2 id="contact-title">Have an idea or a project? Let’s talk.</h2>
-          <p>I’m open to collaborations, freelance work and feedback on TestDay.</p>
-        </div>
-        <!-- EDIT: add Telegram / email / LinkedIn, e.g.
-             <li><a href="https://t.me/your_handle" target="_blank" rel="noopener">Telegram</a></li>
-             <li><a href="mailto:hello@ulugbekisoqov.uz">hello@ulugbekisoqov.uz</a></li> -->
-        <ul class="contact-links">
-          <li><a href="https://github.com/ulugbek220907" target="_blank" rel="noopener">GitHub</a></li>
-          <li><a href="https://testday.uz" target="_blank" rel="noopener">testday.uz</a></li>
-          <li><a href="https://cifssupport.me" target="_blank" rel="noopener">cifssupport.me</a></li>
+    <section class="panel results" id="results" aria-labelledby="results-title">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <p class="label">Results</p>
+          <h2 id="results-title">Sixteen weeks in production</h2>
+          <p class="sec-note">19 Aug – 9 Dec 2026, counted from the system’s own logs. No company financial figures are shown.</p>
+        </header>
+        <ul class="figures">
+          <li class="reveal"><span class="fig-n" data-count="110411">110,411</span><span class="fig-l">automated actions logged by the system</span></li>
+          <li class="reveal"><span class="fig-n" data-count="18">18</span><span class="fig-l">AI agents that run on a schedule</span></li>
+          <li class="reveal"><span class="fig-n" data-count="81">81</span><span class="fig-l">days in a row the owner’s 08:00 brief arrived</span></li>
+          <li class="reveal"><span class="fig-n" data-count="390">390</span><span class="fig-l">staff daily reports accepted, 92% submitted in November</span></li>
+          <li class="reveal"><span class="fig-n" data-count="24">24</span><span class="fig-l">of 24 customer complaints resolved in Nov–Dec, median 1.6 hours</span></li>
+          <li class="reveal"><span class="fig-n" data-count="284">284</span><span class="fig-l">of the system’s 302 commits are mine</span></li>
         </ul>
+      </div>
+    </section>
+
+    <section class="panel work" id="work" aria-labelledby="work-title">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <p class="label">Work</p>
+          <h2 id="work-title">What I automated</h2>
+          <p class="sec-text">At EMJIEM LLC, a Tashkent group of Garmin stores, B2B equipment sales and self-service laundries. One system, used by 13 people from the Director to the laundry staff.</p>
+        </header>
+        <ul class="outcomes">
+          <li class="reveal">
+            <h3>Management reporting</h3>
+            <p>The owner gets a one-page brief at 08:00 every morning: goals, tasks, sales and payments.</p>
+          </li>
+          <li class="reveal">
+            <h3>Staff reports and tasks</h3>
+            <p>Daily reports close at 22:00 with KPI points. Every task needs proof of work and goes to the owner after three working days.</p>
+          </li>
+          <li class="reveal">
+            <h3>Customer complaints</h3>
+            <p>A QR code opens a complaint page in three languages, and each complaint becomes a ticket for the right department.</p>
+          </li>
+          <li class="reveal">
+            <h3>Sales leads</h3>
+            <p>Tenders and B2B leads are found and checked by AI: 170 so far, handed to each salesperson at 08:00.</p>
+          </li>
+          <li class="reveal">
+            <h3>Accounting checks</h3>
+            <p>Every working day, accounting gets the differences between SAP, 1C and Billz in one workbook.</p>
+          </li>
+          <li class="reveal">
+            <h3>AI analyst</h3>
+            <p>The owner asks in plain words and gets answers from SAP, 1C, Billz and Verifix.</p>
+          </li>
+          <li class="reveal">
+            <h3>Warehouse</h3>
+            <p>A stock-control app with blind counts and approvals, built in 10 days. 18 warehouses and 696 items loaded.</p>
+          </li>
+          <li class="reveal">
+            <h3>Data access</h3>
+            <p>IT sees no company figures, me included. The owner grants access per person and can revoke it in one tap.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <div class="paper">
+      <section class="panel profile" id="profile" aria-labelledby="profile-title">
+        <div class="wrap">
+          <header class="sec-head reveal">
+            <p class="label">Profile</p>
+            <h2 id="profile-title">Experience and education</h2>
+          </header>
+          <div class="profile-grid">
+            <div class="entry reveal">
+              <p class="entry-k">Experience</p>
+              <h3 class="entry-t">IT Specialist / AI Agent Builder</h3>
+              <p class="entry-m"><span>EMJIEM LLC, Tashkent</span><span>Aug 2026 – Present</span></p>
+              <p class="entry-d">Reporting directly to the Director. I built and run the company’s automation system.</p>
+            </div>
+            <div class="entry reveal">
+              <p class="entry-k">Education</p>
+              <h3 class="entry-t">BSc, Information and Communication Engineering</h3>
+              <p class="entry-m"><span>Inha University in Tashkent</span><span>2025 – 2029, expected</span></p>
+            </div>
+            <dl class="skills">
+              <div class="reveal"><dt>Automation</dt><dd>AI agents, scheduled jobs, Telegram bots, reports in PDF, Word and Excel</dd></div>
+              <div class="reveal"><dt>Business systems</dt><dd>SAP Business One, 1C, Billz, Verifix, Google Sheets</dd></div>
+              <div class="reveal"><dt>Engineering</dt><dd>Python, FastAPI, PostgreSQL, JavaScript, TypeScript, Rust, C, C++</dd></div>
+              <div class="reveal"><dt>Languages</dt><dd>Uzbek, native<br>English, B2<br>Russian, intermediate</dd></div>
+            </dl>
+          </div>
+        </div>
       </section>
 
+      <section class="panel projects" id="projects" aria-labelledby="projects-title">
+        <div class="wrap">
+          <header class="sec-head reveal">
+            <p class="label">Projects</p>
+            <h2 id="projects-title">Other work</h2>
+          </header>
+          <ul class="cards">
+            <li class="card reveal">
+              <p class="card-k">cifssupport.me</p>
+              <h3 class="card-t">CIFS Support Quizium</h3>
+              <p class="card-d">Quizzes and mock exams for CIFS students, with listening recordings. I am its developer and technical support.</p>
+              <a class="card-link" href="https://cifssupport.me" target="_blank" rel="noopener">Open the site<span class="visually-hidden"> cifssupport.me (opens in a new tab)</span> <span aria-hidden="true">↗</span></a>
+            </li>
+            <li class="card reveal">
+              <p class="card-k">Inha University team project</p>
+              <h3 class="card-t">Market Nexus</h3>
+              <p class="card-d">An online marketplace in C++ and Qt. I built login and registration, user-data storage and the screens.</p>
+            </li>
+            <li class="card reveal">
+              <p class="card-k">Desktop app</p>
+              <h3 class="card-t">Restaurant Booking App</h3>
+              <p class="card-d">Customers find restaurants and cafés on a map and book tables; owners manage venues and approvals. Python, PyQt5, PostgreSQL.</p>
+            </li>
+            <li class="card reveal">
+              <p class="card-k">GitHub</p>
+              <h3 class="card-t">Image-to-ASCII Art Converter</h3>
+              <p class="card-d">A C program that turns images into ASCII art with a two-character shading scheme.</p>
+              <a class="card-link" href="https://github.com/Ulugbek220907/Image-to-ASCII-two-character-art-" target="_blank" rel="noopener">View the code<span class="visually-hidden"> on GitHub (opens in a new tab)</span> <span aria-hidden="true">↗</span></a>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="panel cv" id="cv" aria-labelledby="cv-title">
+        <div class="wrap">
+          <header class="sec-head reveal">
+            <p class="label">CV</p>
+            <h2 id="cv-title">CV and resume</h2>
+            <p class="sec-text">The same facts at two lengths. PDF to read, Word for application forms.</p>
+          </header>
+          <div class="docs">
+            <article class="doc reveal" aria-labelledby="doc-resume">
+              <a class="doc-page" href="/cv/Ulugbek-Isoqov-Resume.pdf" tabindex="-1" aria-hidden="true">
+                <img src="/img/resume-page.webp" width="600" height="850" loading="lazy" decoding="async" alt="">
+              </a>
+              <div class="doc-text">
+                <h3 id="doc-resume">Resume <span>One page</span></h3>
+                <p class="doc-links">
+                  <a href="/cv/Ulugbek-Isoqov-Resume.pdf" download>PDF<span class="doc-size">116 KB</span></a>
+                  <a href="/cv/Ulugbek-Isoqov-Resume.docx" download>Word<span class="doc-size">11 KB</span></a>
+                </p>
+              </div>
+            </article>
+            <article class="doc reveal" aria-labelledby="doc-cv">
+              <a class="doc-page" href="/cv/Ulugbek-Isoqov-CV.pdf" tabindex="-1" aria-hidden="true">
+                <img src="/img/cv-page.webp" width="600" height="850" loading="lazy" decoding="async" alt="">
+              </a>
+              <div class="doc-text">
+                <h3 id="doc-cv">CV <span>Two pages</span></h3>
+                <p class="doc-links">
+                  <a href="/cv/Ulugbek-Isoqov-CV.pdf" download>PDF<span class="doc-size">167 KB</span></a>
+                  <a href="/cv/Ulugbek-Isoqov-CV.docx" download>Word<span class="doc-size">13 KB</span></a>
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
     </div>
+
+    <section class="panel contact" id="contact" aria-labelledby="contact-title">
+      <div class="wrap contact-in">
+        <div class="contact-text">
+          <p class="label reveal">Contact</p>
+          <h2 id="contact-title" class="reveal">Write to me</h2>
+          <p class="reveal"><a class="mail" href="mailto:ulugbekisoqov22@gmail.com">ulugbekisoqov22@gmail.com</a></p>
+          <ul class="contact-links reveal">
+            <li><a href="https://www.linkedin.com/in/ulugbekisoqov22" target="_blank" rel="noopener">LinkedIn<span class="visually-hidden"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></li>
+            <li><a href="https://github.com/Ulugbek220907" target="_blank" rel="noopener">GitHub<span class="visually-hidden"> (opens in a new tab)</span> <span aria-hidden="true">↗</span></a></li>
+          </ul>
+        </div>
+        <p class="contact-word" aria-hidden="true">Isoqov</p>
+      </div>
+    </section>
   </main>
 
-  <footer class="footer wrap">
-    <p>© <span id="year">2026</span> Ulugbek Isoqov</p>
-    <a href="#">Back to the stars</a>
+  <footer class="foot">
+    <div class="wrap foot-row">
+      <p>© <span data-year>2026</span> Ulugbek Isoqov</p>
+      <p>Tashkent, Uzbekistan</p>
+      <p><a href="#top">Back to top <span aria-hidden="true">↑</span></a></p>
+    </div>
   </footer>
 
+  <script src="/js/vendor/lenis.min.js" defer></script>
   <script src="/script.js" defer></script>
 </body>
 </html>
