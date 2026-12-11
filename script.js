@@ -14,8 +14,9 @@
     return window.matchMedia ? window.matchMedia(q) : { matches: false };
   }
   var reduce = media('(prefers-reduced-motion: reduce)').matches;
-  // keep in step with the panel rule in styles.css
-  var panelMode = media('(min-width: 960px) and (min-height: 640px)');
+  // Section paging runs wherever there is a mouse or trackpad, at any window size.
+  // Panels taller than the window are shown in steps. Touch screens snap with CSS instead.
+  var panelMode = media('(hover: hover) and (pointer: fine), (min-width: 1024px) and (any-pointer: fine)');
 
   function $(sel, ctx) { return (ctx || document).querySelector(sel); }
   function $$(sel, ctx) { return Array.prototype.slice.call((ctx || document).querySelectorAll(sel)); }
