@@ -33,9 +33,9 @@ download buttons.
 
 ## Scrolling
 
-On a screen at least 960 px wide and 640 px tall, one mouse-wheel or trackpad gesture, or one press of Page Down,
+With a mouse or trackpad, at any window size, one mouse-wheel or trackpad gesture, or one press of Page Down,
 Space or an arrow key, moves the page by one panel. A panel taller than the window is shown in steps. Touch
-screens keep their own scrolling, and people who turn on "reduce motion" get normal scrolling with no animation.
+screens scroll natively and settle on the start of each section, and people who turn on "reduce motion" get normal scrolling with no animation.
 Moving the keyboard focus with Tab to a link in another panel brings that whole panel into view. The timing is in `script.js`: `glide(target, 1.15)` is the length of one page turn in seconds, and `QUIET` is how
 long the wheel must rest before a new gesture can turn another page.
 
